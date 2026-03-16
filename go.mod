@@ -1,4 +1,4 @@
-module github.com/Geomeshes/fiber-swagger
+module github.com/Geomeshes/fiber-swagger/v2
 
 go 1.25.0
 
